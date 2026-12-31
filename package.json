@@ -18,6 +18,8 @@
   "homepage": "https://github.com/Niklas31/homebridge-aeg-robot-matter#readme",
   "keywords": [
     "homebridge-plugin",
+    "supports-hap",
+    "supports-matter",
     "homebridge",
     "matter",
     "aeg",
